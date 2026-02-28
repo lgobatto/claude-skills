@@ -1,0 +1,26 @@
+{
+  "name": "@lgobatto/skills",
+  "version": "1.0.0",
+  "description": "Personal AI agent skills — Claude Code, Cursor, Codex",
+  "type": "module",
+  "bin": {
+    "lgobatto-skills": "./bin/install.js"
+  },
+  "files": [
+    "bin",
+    "skills"
+  ],
+  "dependencies": {
+    "@clack/prompts": "^0.9.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["claude", "cursor", "codex", "skills", "rules", "ai-agent"],
+  "author": "Leonardo Gobatto",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lgobatto/claude-skills.git"
+  }
+}
